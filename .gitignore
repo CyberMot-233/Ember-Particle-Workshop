@@ -1,0 +1,29 @@
+# Ember local backups and logs
+Backups/
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+*.pubxml.user
+# Build output and IDE state
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+.vs/
+.vscode/
+.idea/
+TestResults/
+# Local test artifacts
+/源码/uitest/main.png
+/源码/uitest/folder.png
+/源码/batcheval/副本_*/
+# Local credentials and OS metadata
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+Thumbs.db
+Desktop.ini
+.DS_Store

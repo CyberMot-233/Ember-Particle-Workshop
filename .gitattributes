@@ -1,0 +1,5 @@
+# Preserve original bytes of the distributed Windows package.
+* -text
+*.exe binary
+*.ico binary
+*.png binary

@@ -1,0 +1,5 @@
+﻿源码说明
+
+app：独立工具的全部源码。使用 .NET 10 SDK 在该目录执行 dotnet publish -c Release。运行生成的 Ember.exe --check 可在不打开可见窗口的情况下只读检查界面资源及默认目录；返回 0 表示通过。
+uitest：WPF 离屏测试。以平田宅邸正式粒子目录为只读输入，运行 dotnet run -c Release，输出 main.png 和 folder.png。不会点击确认应用。
+batcheval：本机工程回归测试，使用 D:\ChatGPT\hammer\hirata_torch 中的 changes.json、backup 和正式目录的未变化源文件。在 batcheval 目录运行 dotnet run -c Release，只会对独立的临时副本执行写入、回退及异常测试。这不是程序运行依赖。
